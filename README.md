@@ -5,6 +5,7 @@
 [GRF]: https://sdfi.dk/om-os/organisation/geografiske-referencer
 
 EN RANDOM RETTELSE
+en til random rettlese
 
 FIRE er SDFIs interne grænseflade til at læse og skrive data i vores
 fikspunktregister, ét af vores vigtigste dataarkiver.
